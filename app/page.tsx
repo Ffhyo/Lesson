@@ -80,6 +80,28 @@ export default function LoginPage() {
           </a>
         </p>
       </div>
+      <section>
+  <h1>Lesson - Online Learning Platform</h1>
+
+  <p>
+    Learn, practice, and access educational resources for students and teachers.
+  </p>
+
+  <h2>Learn Online</h2>
+  <p>
+    Explore lessons and educational resources designed to make learning easier.
+  </p>
+
+  <h2>For Students</h2>
+  <p>
+    Access learning materials and practice resources to support your studies.
+  </p>
+
+  <h2>For Teachers</h2>
+  <p>
+    Find resources that can help with teaching and classroom preparation.
+  </p>
+</section>
     </main>
   );
 }
