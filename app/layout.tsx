@@ -16,6 +16,14 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Lesson - Online Learning Platform",
   description: "Lesson is an online learning platform for students and teachers.",
+  keywords: [
+    "Lesson",
+    "online learning",
+    "education",
+    "students",
+    "teachers",
+    "learning platform",
+  ],
   verification: {
     google: "3GifoxqixOL7aNFK-hxT7EYa_x2QpJnJOgeNoIM-HvE",
   },
