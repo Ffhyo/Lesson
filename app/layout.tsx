@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Lesson - Online Learning Platform",
   description: "Lesson is an online learning platform for students and teachers.",
   verification: {
-    google: "R9JlUhOmk9yk4WaAiZQZSy2oAuQvOx5I3tsbncZ01_8",
+    google: "3GifoxqixOL7aNFK-hxT7EYa_x2QpJnJOgeNoIM-HvE",
   },
 };
 export default function RootLayout({ children }: LayoutProps<"/">) {
